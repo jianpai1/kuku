@@ -20,55 +20,55 @@
 
 ### 1. 可爱清新进度计划模板
 
-![可爱清新进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_10/cover.webp)
+![可爱清新进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL10.png)
 
 模板编号：`TPL_10`。适合活动、小型项目和轻量排期展示；最大工作数量为40个。
 
 ### 2. 夏日清爽进度计划模板
 
-![夏日清爽进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_9/cover.webp)
+![夏日清爽进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL9.png)
 
 模板编号：`TPL_9`。清爽明快，适合施工计划和阶段进度展示；适合最大工作数量为37个。
 
 ### 3. 暖橙标准进度计划模板
 
-![暖橙标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_8/cover.webp)
+![暖橙标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL8.png)
 
 模板编号：`TPL_8`。工程施工、装修安装和项目实施计划；适合最大工作数量为36。
 
 ### 4. 蓝绿标准进度计划模板
 
-![蓝绿标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_7/cover.webp)
+![蓝绿标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL7.png)
 
 模板编号：`TPL_7`。适合工程项目、任务排期和汇报展示；最大工作数量为36个。
 
 ### 5. 商务标准进度计划模板
 
-![商务标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_6/cover.webp)
+![商务标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL6.png)
 
 模板编号：`TPL_6`。蓝白商务版式，适合正式进度管理输出；适合最大工作数量为33个。
 
 ### 6. 通用商务进度计划模板
 
-![通用商务进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_5/cover.webp)
+![通用商务进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL5.png)
 
 模板编号：`TPL_5`。通用性强，适配多类项目进度管理场景；适合最大工作数量为20个。
 
 ### 7. 简约标准进度计划模板
 
-![简约标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_4/cover.webp)
+![简约标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL4.png)
 
 模板编号：`TPL_4`。简洁留白，适合打印、汇报和日常管理；适合最大工作数量为23个。
 
 ### 8. 橙色背景标准进度计划模板
 
-![橙色背景标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_3/cover.webp)
+![橙色背景标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL3.png)
 
 模板编号：`TPL_3`。暖橙商务配色，版式规整清晰，适合工程施工、装修安装、项目实施等常规进度计划场景。；适合最大工作数量为36个。
 
 ### 9. 经典标准进度计划模板
 
-![经典标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/TPL_1/cover.webp)
+![经典标准进度计划模板](https://file.jianpai.shigongzhe.cn/template-case/ai/TPL1.png)
 
 模板编号：`TPL_1`。经典横道图结构，适合大多数施工项目；适合最大工作数量为39个。
 
@@ -236,7 +236,7 @@
       "template_id": "TPL_10",
       "name": "可爱清新进度计划模板",
       "description": "适合活动、小型项目和轻量排期展示\n最大工作数量为40个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_10/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL10.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-19T19:49:12.000Z",
@@ -400,7 +400,7 @@
       "template_id": "TPL_9",
       "name": "夏日清爽进度计划模板",
       "description": "清爽明快，适合施工计划和阶段进度展示\n适合最大工作数量为37个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_9/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL9.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-13T02:54:23.000Z",
@@ -550,7 +550,7 @@
       "template_id": "TPL_8",
       "name": "暖橙标准进度计划模板",
       "description": "工程施工、装修安装和项目实施计划\n适合最大工作数量为36",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_8/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL8.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-13T03:09:52.000Z",
@@ -728,7 +728,7 @@
       "template_id": "TPL_7",
       "name": "蓝绿标准进度计划模板",
       "description": "适合工程项目、任务排期和汇报展示\n最大工作数量为36个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_7/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL7.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-13T03:10:07.000Z",
@@ -892,7 +892,7 @@
       "template_id": "TPL_6",
       "name": "商务标准进度计划模板",
       "description": "蓝白商务版式，适合正式进度管理输出\n适合最大工作数量为33个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_6/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL6.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-13T03:10:25.000Z",
@@ -1054,7 +1054,7 @@
       "template_id": "TPL_5",
       "name": "通用商务进度计划模板",
       "description": "通用性强，适配多类项目进度管理场景\n适合最大工作数量为20个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_5/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL5.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-13T03:10:50.000Z",
@@ -1217,7 +1217,7 @@
       "template_id": "TPL_4",
       "name": "简约标准进度计划模板",
       "description": "简洁留白，适合打印、汇报和日常管理\n适合最大工作数量为23个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_4/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL4.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-13T02:51:32.000Z",
@@ -1381,7 +1381,7 @@
       "template_id": "TPL_3",
       "name": "橙色背景标准进度计划模板",
       "description": "暖橙商务配色，版式规整清晰，适合工程施工、装修安装、项目实施等常规进度计划场景。\n适合最大工作数量为36个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_3/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL3.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-19T19:49:33.000Z",
@@ -1545,7 +1545,7 @@
       "template_id": "TPL_1",
       "name": "经典标准进度计划模板",
       "description": "经典横道图结构，适合大多数施工项目\n适合最大工作数量为39个",
-      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/TPL_1/cover.webp",
+      "image_url": "https://file.jianpai.shigongzhe.cn/template-case/ai/TPL1.png",
       "image_access_verified": false,
       "schema_revision": "1.0.0",
       "updated_at": "2026-11-13T03:11:26.000Z",
